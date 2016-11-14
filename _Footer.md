@@ -1,0 +1,1 @@
+[ozkary.com](ozkary.com)
